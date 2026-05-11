@@ -1,0 +1,42 @@
+.user-page {
+    padding: 80px 0;
+    background: #0f0710;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.user-card {
+    max-width: 520px;
+    margin: 40px auto;
+    background: #1e1326;
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(155, 109, 240, 0.2);
+}
+
+.user-card img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #9b6df0;
+    margin-bottom: 25px;
+}
+
+.user-card h2 {
+    color: #9b6df0;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.user-card p {
+    margin: 14px 0;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.user-card strong {
+    color: #dcd7e2;
+}

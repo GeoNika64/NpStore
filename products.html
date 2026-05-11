@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NP Store - Products</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="./assets/download.png" type="image/x-icon" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <div class="logo">NP</div>
+        <div class="text-logo">Gaming</div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="user.html">Account</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="api-products">
+      <div class="container">
+        <h2 class="section-title">All Products</h2>
+        <div id="products-container" class="product-gap"></div>
+      </div>
+    </section>
+  </main>
+
+ 
+   
+  <div id="product-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      
+      <div class="modal-body">
+        <div class="modal-left">
+          <img id="modal-image" src="" alt="">
+        </div>
+        
+        <div class="modal-right">
+          <h2 id="modal-title"></h2>
+          <p id="modal-category"></p>
+          <p id="modal-description"></p>
+          <p class="modal-price" id="modal-price"></p>
+          <button class="cart-button modal-cart-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <h3>NP Gaming</h3>
+        <p>Contact us: <a href="mailto:support@npgaming.com">support@npgaming.com</a></p>
+        <p>Phone: +995 555 123 456</p>
+      </div>
+      <div class="footer-right">
+        <p>&copy; 2025 NP Gaming. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
